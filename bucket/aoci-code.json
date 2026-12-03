@@ -1,5 +1,5 @@
 {
-    "version": "0.2.0-rc8",
+    "version": "0.2.0-rc10",
     "description": "CLI and MCP server for persistent, governed code and database knowledge for AI coding agents",
     "homepage": "https://github.com/aoci-spec/aoci-code",
     "license": "FSL-1.1-MIT",
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aoci-spec/aoci-code/releases/download/v0.2.0-rc8/aoci_0.2.0-rc8_windows_amd64.zip",
-            "hash": "5122f0999bca01b1624155fae328e07c137249862aca4865c33d9caf473758e8"
+            "url": "https://github.com/aoci-spec/aoci-code/releases/download/v0.2.0-rc10/aoci_0.2.0-rc10_windows_amd64.zip",
+            "hash": "1f166d629ba9758a0b8e900d6779f6014e79585deb5d7b05ee42aa78006dadd6"
         },
         "arm64": {
-            "url": "https://github.com/aoci-spec/aoci-code/releases/download/v0.2.0-rc8/aoci_0.2.0-rc8_windows_arm64.zip",
-            "hash": "8ac39f2d98aea3f84ef7948f6c0056cdee9dabc5c9c31d96ba8e3013aadb7d9e"
+            "url": "https://github.com/aoci-spec/aoci-code/releases/download/v0.2.0-rc10/aoci_0.2.0-rc10_windows_arm64.zip",
+            "hash": "b60f6e586bfc051791d7d333eb2f23a24ea31621cb97e060fff37bf598373069"
         }
     },
     "bin": "aoci.exe",
