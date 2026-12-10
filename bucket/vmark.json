@@ -1,5 +1,5 @@
 {
-    "version": "1.0.13",
+    "version": "1.0.14",
     "description": "面向人类与 AI 协作的纯文本工作区，支持 Markdown 所见即所得编辑、多格式预览和 MCP 集成",
     "homepage": "https://github.com/xiaolai/vmark",
     "license": "ISC",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xiaolai/vmark/releases/download/v1.0.13/VMark_1.0.13_x64-setup.exe#/dl.7z",
-            "hash": "e360850808c50b4ede1dad884997efd15f266dc31499d8890e9f813d346f71f3"
+            "url": "https://github.com/xiaolai/vmark/releases/download/v1.0.14/VMark_1.0.14_x64-setup.exe#/dl.7z",
+            "hash": "9ff222077a41fc79e731dda71eaacd399de8a174882dc163bc5cbf714b9f49b0"
         }
     },
     "pre_install": "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force",
