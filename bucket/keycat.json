@@ -1,5 +1,5 @@
 {
-    "version": "1.5.0",
+    "version": "1.6.0",
     "description": "住在系统托盘的桌面宠物黑猫：跟着键盘动爪、跟着鼠标转头，烦躁时甩尾捶桌",
     "homepage": "https://github.com/ElloboDK/KeyCat",
     "license": {
@@ -17,8 +17,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ElloboDK/KeyCat/releases/download/v1.5.0/KeyCat-Windows-Setup.exe#/dl.7z",
-            "hash": "955186c4a48577c282e291ba40d6fe3e0c1f0754af1bbfc58261ca0ba60cad1e"
+            "url": "https://github.com/ElloboDK/KeyCat/releases/download/v1.6.0/KeyCat-Windows-Setup.exe#/dl.7z",
+            "hash": "91ff0b3553bdd163a145a4d1a921235c9a48bc81aabf2ec5b28b3115044b6cec"
         }
     },
     "pre_install": "Remove-Item -LiteralPath \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force",
