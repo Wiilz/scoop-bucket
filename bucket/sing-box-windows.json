@@ -1,5 +1,5 @@
 {
-    "version": "2.5.0",
+    "version": "2.7.0",
     "description": "基于 Tauri 2.0 + Vue 3 的 Sing-Box GUI 客户端，支持多协议、订阅管理、TUN 模式",
     "homepage": "https://github.com/xinggaoya/sing-box-windows",
     "license": "MIT",
@@ -13,12 +13,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xinggaoya/sing-box-windows/releases/download/v2.5.0/sing-box-windows-portable.zip",
-            "hash": "3fe043771688962fac4d9f4c25b6f01e517c7270395b6b31ac786871ccb6c659"
+            "url": "https://github.com/xinggaoya/sing-box-windows/releases/download/v2.7.0/sing-box-windows-portable.zip",
+            "hash": "c50d87f9cca133b0ecec16a711126e4b089738315aa0211317f9f6881a6bcb7c"
         },
         "arm64": {
-            "url": "https://github.com/xinggaoya/sing-box-windows/releases/download/v2.5.0/sing-box-windows-arm64-portable.zip",
-            "hash": "7103afe979ee6edda8b0784f531a52fef378d31b93bdb1dcb6fe4d8d70cc6d13"
+            "url": "https://github.com/xinggaoya/sing-box-windows/releases/download/v2.7.0/sing-box-windows-arm64-portable.zip",
+            "hash": "cb1f53737064a2ee6e91fbff736f3ab6bb0c6540a75afb3e4d11b032b45a91eb"
         }
     },
     "bin": "sing-box-windows.exe",
